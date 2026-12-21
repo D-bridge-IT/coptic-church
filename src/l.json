@@ -51,13 +51,13 @@
   "id": "l05",
   "cat": "l",
   "q_ar": "ماذا يحدث في طقس تقديم الحمل؟",
-  "a_ar": "في تقديم الحمل يختار الكاهن من بين القرابين المقدَّمة أفضلها ليكون الحمل، ويمسحه ويرشمه بعلامة الصليب، ويمزج الخمر بقليل من الماء. ثم يطوف به حول المذبح بينما يرتل الشعب لحن «الليلويا»، ويختم بصلاة الشكر وصلاة التقدمة.",
+  "a_ar": "في تقديم الحمل يختار الكاهن من بين القرابين المقدَّمة أفضلها ليكون الحمل، ويمسحه بيده المبلولة ويرشمه بعلامة الصليب، ويسكب الخمر في الكأس ممزوجًا بقليل من الماء. ثم يطوف حول المذبح حاملًا الحمل ملفوفًا في لفافة فوق رأسه، بينما يرتل الشعب «الليلويا» مع آيات من المزامير، ويختم بصلاة الشكر وصلاة التقدمة.",
   "q_ru": "Что происходит во время чина приношения Агнца?",
-  "a_ru": "При приношении Агнца священник выбирает из принесённых просфор лучшую, чтобы она стала Агнцем, отирает её и осеняет крестным знамением, а вино смешивает с небольшим количеством воды. Затем он обходит с ним вокруг престола, пока народ поёт «Аллилуия», и завершает благодарственной молитвой и молитвой приношения.",
+  "a_ru": "При приношении Агнца священник выбирает из принесённых просфор лучшую, чтобы она стала Агнцем, проводит по ней увлажнённой рукой и осеняет её крестным знамением, а вино вливает в чашу, смешивая его с небольшим количеством воды. Затем, держа Агнца, обвитого покровом, над головой, он обходит вокруг престола, пока народ поёт стихи псалмов с «Аллилуия», и завершает благодарственной молитвой и молитвой приношения.",
   "q_de": "Was geschieht bei der Darbringung des Lammes?",
-  "a_de": "Bei der Darbringung des Lammes wählt der Priester unter den dargebrachten Broten das beste aus, damit es das Lamm werde, wischt es ab und bezeichnet es mit dem Kreuzzeichen; den Wein mischt er mit ein wenig Wasser. Dann umschreitet er damit den Altar, während das Volk das „Alleluja“ singt, und schließt mit dem Dankgebet und dem Gebet der Darbringung.",
+  "a_de": "Bei der Darbringung des Lammes wählt der Priester unter den dargebrachten Broten das beste aus, damit es das Lamm werde, streicht mit befeuchteter Hand darüber und bezeichnet es mit dem Kreuzzeichen; den Wein gießt er in den Kelch und mischt ihn mit ein wenig Wasser. Dann umschreitet er, das in ein Velum gehüllte Lamm über dem Kopf haltend, den Altar, während das Volk Psalmverse mit dem „Alleluja“ singt, und schließt mit dem Dankgebet und dem Gebet der Darbringung.",
   "q_en": "What happens during the rite of the Offering of the Lamb?",
-  "a_en": "In the Offering of the Lamb the priest chooses the best of the offered loaves to become the Lamb, wipes it and signs it with the sign of the cross, and mixes the wine with a little water. Then he goes around the altar with it while the people chant the “Alleluia,” and he concludes with the Prayer of Thanksgiving and the Prayer of the Offertory."
+  "a_en": "In the Offering of the Lamb the priest chooses the best of the offered loaves to become the Lamb, passes his moistened hand over it and signs it with the sign of the cross, and pours the wine into the chalice, mixing it with a little water. Then, holding the Lamb wrapped in a veil above his head, he goes around the altar while the people chant psalm verses with “Alleluia,” and he concludes with the Prayer of Thanksgiving and the Prayer of the Offertory."
  },
  {
   "id": "l06",
@@ -183,25 +183,25 @@
   "id": "l16",
   "cat": "l",
   "q_ar": "ما هو حامل الأيقونات (حجاب الهيكل)، وما ترتيب أيقوناته؟",
-  "a_ar": "حامل الأيقونات هو الحاجز الذي يفصل الهيكل عن صحن الكنيسة، وتعلوه الأيقونات المقدسة. وجرت العادة أن توضع أيقونة السيد المسيح عن يمين الباب الملوكي وأيقونة السيدة العذراء عن يساره، وفوق الباب أيقونة العشاء الرباني، وفي أعلاه صفّ أيقونات الرسل الاثني عشر.",
+  "a_ar": "حامل الأيقونات هو الحاجز الذي يفصل الهيكل عن صحن الكنيسة، وتعلوه الأيقونات المقدسة. وجرت العادة أن توضع أيقونة السيد المسيح عن يمين الباب الملوكي وأيقونة السيدة العذراء عن يساره، وكثيرًا ما توضع فوق الباب أيقونة العشاء الرباني مع أيقونات الرسل الاثني عشر، وإن كان الترتيب يختلف من كنيسة إلى أخرى.",
   "q_ru": "Что такое иконостас (завеса алтаря) и как в нём расположены иконы?",
-  "a_ru": "Иконостас — преграда, отделяющая алтарь (хейкаль) от средней части храма, на которой размещены святые иконы. По обычаю икона Господа Иисуса Христа помещается справа от Царских врат, икона Девы Марии — слева, над вратами — икона Тайной вечери, а вверху — ряд икон двенадцати апостолов.",
+  "a_ru": "Иконостас — преграда, отделяющая алтарь (хейкаль) от средней части храма, на которой размещены святые иконы. По обычаю икона Господа Иисуса Христа помещается справа от Царских врат, а икона Девы Марии — слева; над вратами часто помещают икону Тайной вечери и иконы двенадцати апостолов, хотя расположение в разных храмах различается.",
   "q_de": "Was ist die Ikonostase (Altarschranke), und wie sind ihre Ikonen angeordnet?",
-  "a_de": "Die Ikonostase ist die Schranke, die den Altarraum (Haikal) vom Kirchenschiff trennt und auf der die heiligen Ikonen angebracht sind. Nach dem Brauch befindet sich die Ikone des Herrn Christus rechts vom Königstor und die Ikone der Jungfrau Maria links davon; über dem Tor ist die Ikone des Abendmahls angebracht und ganz oben eine Reihe von Ikonen der zwölf Apostel.",
+  "a_de": "Die Ikonostase ist die Schranke, die den Altarraum (Haikal) vom Kirchenschiff trennt und auf der die heiligen Ikonen angebracht sind. Nach dem Brauch befindet sich die Ikone des Herrn Christus rechts vom Königstor und die Ikone der Jungfrau Maria links davon; über dem Tor sind oft die Ikone des Abendmahls und Ikonen der zwölf Apostel angebracht, wobei die Anordnung von Kirche zu Kirche verschieden ist.",
   "q_en": "What is the iconostasis (the sanctuary screen), and how are its icons arranged?",
-  "a_en": "The iconostasis is the screen that separates the sanctuary (haikal) from the nave of the church, and on it the holy icons are placed. By custom the icon of the Lord Christ is placed to the right of the Royal Door and the icon of the Virgin Mary to its left; above the door is the icon of the Last Supper, and at the top a row of icons of the twelve apostles."
+  "a_en": "The iconostasis is the screen that separates the sanctuary (haikal) from the nave of the church, and on it the holy icons are placed. By custom the icon of the Lord Christ is placed to the right of the Royal Door and the icon of the Virgin Mary to its left; above the door there is often the icon of the Last Supper with icons of the twelve apostles, although the arrangement varies from church to church."
  },
  {
   "id": "l17",
   "cat": "l",
   "q_ar": "ما هو المذبح في الكنيسة القبطية، وما خصوصيته؟",
-  "a_ar": "المذبح مائدة مكرَّسة بالميرون المقدس في وسط الهيكل، تعلوه عادةً قبة ويُوضع عليه لوح المذبح الذي توضع فوقه الكأس والصينية. ووفق التقليد القبطي لا يُقام على المذبح الواحد أكثر من قداس واحد في اليوم الواحد، ولذلك تحتوي كنائس كثيرة على أكثر من هيكل.",
+  "a_ar": "المذبح مائدة مكرَّسة بالميرون المقدس في وسط الهيكل، تعلوه عادةً قبة، ويُوضع عليه لوح المذبح المدشَّن هو أيضًا بالميرون. ووفق التقليد القبطي لا يُقام على المذبح الواحد أكثر من قداس واحد في اليوم الواحد، ولذلك تحتوي كنائس كثيرة على أكثر من هيكل.",
   "q_ru": "Что такое престол в коптском храме и в чём его особенность?",
-  "a_ru": "Престол — освящённый святым миром стол в центре алтаря; над ним обычно возвышается сень, а на нём лежит престольная доска, на которую ставят чашу и дискос. По коптской традиции на одном престоле в один день совершается не более одной литургии, поэтому во многих храмах несколько алтарей.",
+  "a_ru": "Престол — освящённый святым миром стол в центре алтаря; над ним обычно возвышается сень, а на нём лежит престольная доска, также помазанная святым миром. По коптской традиции на одном престоле в один день совершается не более одной литургии, поэтому во многих храмах несколько алтарей.",
   "q_de": "Was ist der Altar in der Koptischen Kirche, und was ist seine Besonderheit?",
-  "a_de": "Der Altar ist ein mit dem heiligen Myron geweihter Tisch in der Mitte des Altarraums; über ihm erhebt sich gewöhnlich ein Baldachin, und auf ihm liegt die Altartafel, auf die Kelch und Patene gestellt werden. Nach koptischer Tradition wird auf einem Altar an einem Tag nicht mehr als eine Liturgie gefeiert; deshalb haben viele Kirchen mehr als einen Altarraum.",
+  "a_de": "Der Altar ist ein mit dem heiligen Myron geweihter Tisch in der Mitte des Altarraums; über ihm erhebt sich gewöhnlich ein Baldachin, und auf ihm liegt die Altartafel, die ebenfalls mit Myron gesalbt ist. Nach koptischer Tradition wird auf einem Altar an einem Tag nicht mehr als eine Liturgie gefeiert; deshalb haben viele Kirchen mehr als einen Altarraum.",
   "q_en": "What is the altar in the Coptic Church, and what is special about it?",
-  "a_en": "The altar is a table consecrated with the Holy Myron in the center of the sanctuary; it is usually surmounted by a dome (canopy), and on it lies the altar board on which the chalice and paten are placed. According to Coptic tradition no more than one liturgy is celebrated on a single altar on the same day; for this reason many churches have more than one sanctuary."
+  "a_en": "The altar is a table consecrated with the Holy Myron in the center of the sanctuary; it is usually surmounted by a dome (canopy), and on it lies the altar board, which is likewise anointed with Myron. According to Coptic tradition no more than one liturgy is celebrated on a single altar on the same day; for this reason many churches have more than one sanctuary."
  },
  {
   "id": "l18",
@@ -219,13 +219,13 @@
   "id": "l19",
   "cat": "l",
   "q_ar": "ما هي الملابس الكهنوتية في الكنيسة القبطية؟",
-  "a_ar": "يرتدي الكاهن أثناء الخدمة التونية البيضاء رمزًا للطهارة، ويضع فوقها البطرشيل الذي يُعد علامة الكهنوت، وقد يلبس الصدرة (رداء عريض ينسدل من العنق إلى الأمام) والبرنس (رداء واسع بلا أكمام) وعلى رأسه الشملة. ويلبس الشمامسة كذلك التونية البيضاء مع البطرشيل بطريقة تختلف بحسب رتبة كل منهم.",
+  "a_ar": "يرتدي الكاهن أثناء الخدمة التونية البيضاء رمزًا للطهارة، ويضع فوقها البطرشيل الذي يُعد علامة الكهنوت، وهو عند الكاهن على هيئة صدرة عريضة تنسدل من العنق إلى الأمام، وقد يلبس في المناسبات الاحتفالية البرنس (رداء واسع بلا أكمام)، وعلى رأسه الشملة. ويلبس الشمامسة كذلك التونية البيضاء مع البطرشيل بطريقة تختلف بحسب رتبة كل منهم.",
   "q_ru": "Каковы священные облачения в Коптской церкви?",
-  "a_ru": "Во время службы священник облачается в белую тунию — символ чистоты, а поверх неё надевает епитрахиль (батрашиль) — знак священства; он может также надевать садру (широкое облачение, ниспадающее спереди от шеи), бурнус (широкое облачение без рукавов) и головной покров (шамла). Диаконы также носят белую тунию с епитрахилью (орарем), повязанной по-разному в зависимости от их степени.",
+  "a_ru": "Во время службы священник облачается в белую тунию — символ чистоты, а поверх неё надевает епитрахиль (батрашиль) — знак священства, которая у священника имеет вид широкого облачения, ниспадающего спереди от шеи (садра); в торжественных случаях он может также надевать бурнус (широкое облачение без рукавов), а на голову — шамлу. Диаконы также носят белую тунию с орарем, который повязывается по-разному в зависимости от их степени.",
   "q_de": "Welche liturgischen Gewänder gibt es in der Koptischen Kirche?",
-  "a_de": "Während des Gottesdienstes trägt der Priester die weiße Tunika als Symbol der Reinheit und darüber die Stola (Batrashil), das Zeichen des Priestertums; er kann außerdem die Sadra (ein breites, vom Hals nach vorn herabfallendes Gewand), den Burnus (einen weiten ärmellosen Mantel) und auf dem Kopf die Schamla tragen. Auch die Diakone tragen die weiße Tunika mit der Stola, die je nach ihrem Rang unterschiedlich angelegt wird.",
+  "a_de": "Während des Gottesdienstes trägt der Priester die weiße Tunika (Tonia) als Symbol der Reinheit und darüber die Stola (Batrashil), das Zeichen des Priestertums, die beim Priester die Form eines breiten, vom Hals nach vorn herabfallenden Gewandstücks (Sadra) hat; zu feierlichen Anlässen kann er außerdem den Burnus (einen weiten ärmellosen Mantel) und auf dem Kopf die Schamla tragen. Auch die Diakone tragen die weiße Tunika mit einer Stola, die je nach ihrem Rang unterschiedlich angelegt wird.",
   "q_en": "What are the priestly vestments in the Coptic Church?",
-  "a_en": "During the service the priest wears the white tunic as a symbol of purity, and over it the stole (batrashil), which is the sign of the priesthood; he may also wear the sadra (a wide vestment falling down the front from the neck), the burnus (a wide sleeveless cope) and on his head the shamla. The deacons likewise wear the white tunic with the stole, worn in a manner that differs according to each one’s rank."
+  "a_en": "During the service the priest wears the white tunic (tonia) as a symbol of purity, and over it the stole (batrashil), the sign of the priesthood, which for the priest has the form of a wide piece falling down the front from the neck (sadra); on solemn occasions he may also wear the burnus (a wide sleeveless cope), and on his head the shamla. The deacons likewise wear the white tunic with a stole, worn in a manner that differs according to each one’s rank."
  },
  {
   "id": "l20",
